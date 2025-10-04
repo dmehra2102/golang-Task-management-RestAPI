@@ -163,7 +163,7 @@ func (h *TaskHandler) DeleteTask(c *gin.Context) {
 	utils.SuccessResponse(c, http.StatusOK, "Task deleted successfully", nil)
 }
 
-func (h *TaskHandler) GetByStats(c *gin.Context) {
+func (h *TaskHandler) GetTaskStats(c *gin.Context) {
 	userID, err := utils.GetUserID(c)
 	if err != nil {
 		utils.ErrorResponse(c, http.StatusUnauthorized, "Unauthorized")
