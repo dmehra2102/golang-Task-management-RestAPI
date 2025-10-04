@@ -99,7 +99,7 @@ func (r *TaskRepository) Delete(id uint) error {
 	return r.db.Delete(&models.Task{}, id).Error
 }
 
-func (r *TaskRepository) GetStatsByUserID(userID int) (map[string]int64, error) {
+func (r *TaskRepository) GetStatsByUserID(userID uint) (map[string]int64, error) {
 	stats := make(map[string]int64)
 
 	// Get counts by status
