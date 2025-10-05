@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: gin-app-config
+  namespace: gin-app-namespace
+data:
+  ENVIRONMENT: "production"
+  PORT: "8080"
+  DATABASE_URL: "postgres://postgres:password@postgres-service:5432/gin_app?sslmode=disable"
